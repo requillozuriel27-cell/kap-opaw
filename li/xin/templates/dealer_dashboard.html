@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>DEALER DASHBOARD</title>
+
+<style>
+
+body{
+background:#0aa4d6;
+font-family:Arial;
+text-align:center;
+color:white;
+}
+
+.navbar{
+background:#008ecf;
+padding:15px;
+display:flex;
+justify-content:space-between;
+}
+
+.logout{
+background:#003366;
+color:white;
+padding:10px 20px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="navbar">
+<h2>🐬 REHAB DEALER</h2>
+
+<a href="/logout/">
+<button class="logout">Logout</button>
+</a>
+
+</div>
+
+<h1>DEALER DASHBOARD</h1>
+<p>HELLO DEALER.</p>
+
+<img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092" width="300">
+
+<script>
+
+/* Detect refresh and logout */
+
+if (performance.navigation.type == 1) {
+    window.location.href = "/logout/";
+}
+
+</script>
+
+</body>
+</html>

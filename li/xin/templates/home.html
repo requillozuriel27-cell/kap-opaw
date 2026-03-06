@@ -1,0 +1,121 @@
+
+
+<!DOCTYPE html>
+
+<html>
+<head>
+
+<title>REHUB Homepage</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:linear-gradient(135deg,#062c4b,#0a5c91);
+color:white;
+overflow:hidden;
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px;
+background:rgba(0,0,0,0.2);
+backdrop-filter:blur(10px);
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:#00eaff;
+}
+
+.navbar a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-weight:bold;
+}
+
+/* CENTER CARD */
+
+.container{
+display:flex;
+justify-content:center;
+align-items:center;
+height:80vh;
+}
+
+.card{
+
+background:rgba(255,255,255,0.1);
+padding:50px;
+border-radius:20px;
+backdrop-filter:blur(20px);
+text-align:center;
+box-shadow:0 0 40px rgba(0,255,255,0.3);
+}
+
+.card h1{
+color:#00eaff;
+}
+
+.btn{
+
+background:#00eaff;
+border:none;
+padding:15px 40px;
+border-radius:10px;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+
+.btn:hover{
+background:white;
+color:#062c4b;
+box-shadow:0 0 20px #00eaff;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="navbar">
+
+<div class="logo">🐬 REHUB</div>
+
+<div>
+<a href="/">Home</a>
+<a href="/login/">Login</a>
+</div>
+
+</div>
+
+<div class="container">
+
+<div class="card">
+
+<h1>Welcome to REHUB</h1>
+
+<p>Smart Marketplace System</p>
+
+<br>
+
+<a href="/login/">
+<button class="btn">Login</button>
+</a>
+
+</div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,89 @@
+
+
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>REHUB Login</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:linear-gradient(135deg,#062c4b,#0a5c91);
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.card{
+
+background:rgba(255,255,255,0.1);
+padding:40px;
+border-radius:20px;
+backdrop-filter:blur(20px);
+box-shadow:0 0 30px rgba(0,255,255,0.4);
+text-align:center;
+color:white;
+
+}
+
+input{
+
+width:250px;
+padding:10px;
+margin:10px;
+border-radius:8px;
+border:none;
+}
+
+button{
+
+padding:12px 25px;
+margin:10px;
+border:none;
+border-radius:10px;
+font-weight:bold;
+background:#00eaff;
+cursor:pointer;
+}
+
+button:hover{
+
+background:white;
+color:#062c4b;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h2>Login</h2>
+
+<form method="POST">
+
+{% csrf_token %}
+
+<input type="text" name="username" placeholder="Username"><br>
+
+<input type="password" name="password" placeholder="Password"><br>
+
+<button name="role" value="user">Login as User</button>
+
+<button name="role" value="dealer">Login as Dealer</button>
+
+</form>
+
+</div>
+
+</body>
+
+</html>
